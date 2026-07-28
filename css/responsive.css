@@ -512,9 +512,16 @@
 
 @media only screen and (max-width: 991px){
     
+	.row-reviews{
+	  display: flex;
+	  flex-direction: column-reverse !important;
+	}
+	.main-slider .title{
+		font-size: 30px;
+		line-height: 50px;
+	}
 
 /*=================== mobile-menu ======================*/
-
   .main-header .navigation {
     display: none;
   } 
