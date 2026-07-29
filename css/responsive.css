@@ -520,6 +520,9 @@
 		font-size: 30px;
 		line-height: 50px;
 	}
+	.service-details-section{
+		padding: 20px;
+	}
 
 /*=================== mobile-menu ======================*/
   .main-header .navigation {

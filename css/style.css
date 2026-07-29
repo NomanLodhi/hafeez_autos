@@ -1871,6 +1871,51 @@ h6 a:hover{
   left: 0px;
   top: 2px;
 }
+.whatsapp-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #25D366;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 14px 30px;
+    border-radius: 50px;
+    margin-top: 20px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.35);
+}
+
+.whatsapp-cta-btn i {
+    font-size: 20px;
+}
+.service-details-section{
+  padding: 50px;
+}
+.whatsapp-cta-btn:hover {
+    background-color: #1ebe57;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.5);
+    text-decoration: none;
+}
+.content-box .list li{
+  position: relative;
+  font-size: 15px;
+  margin-bottom: 10px;
+  padding: 0px 0px 0px 24px;
+}
+.content-box .list li:before{
+  position: absolute;
+  content: "\f00c";
+  font-family: 'FontAwesome';
+  font-size: 13px;
+  color: #f2210a;
+  left: 0px;
+  top: 2px;
+}
 .about-img img{
   width: 100%;
 }
