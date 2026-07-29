@@ -2325,8 +2325,16 @@ h6 a:hover{
 ***/
 
 
-.testimonial-section{
+.testimonial-section .row {
   padding: 100px 0px 30px 0px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.testimonial-section .testimonial-column {
+    display: flex;
+}
+.testimonial-section .single-testimonial-content {
+    width: 100%;
 }
 .single-testimonial-content{
   position: relative;
